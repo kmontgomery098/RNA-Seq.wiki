@@ -9,9 +9,9 @@ Reads were aligned to the GRCm38 release 84 version of the M. musculus genome fr
 HISAT2 produced .samfiles that were then converted and sorted within a single step to .bam files using samtools.
 
 
-`
+```
 for file in $DATA/*.sam; do
 	BASE=$(basename $file .sam)
 	$S/samtools sort -@ 8 -o $BASE.bam $BASE.sam; done
-`
+```
 
