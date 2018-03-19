@@ -2,12 +2,23 @@
 
 This wiki is a condensed version of the differential expression analysis of neuronal cell type-specific translational profiles. The guide is designed to provide reproducible code that can be generally applied to any directory structure.  
 
-## Experimental Design
+## Analysis Steps
+
+
+
+
+
+
+Experimental Design
 
 Covariates: 
 * gender
 * cell type
 * brain region 
+
+
+
+
 
 Filtering 
 
