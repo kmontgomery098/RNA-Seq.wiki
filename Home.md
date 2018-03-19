@@ -1,12 +1,13 @@
-Welcome to the RNA-Seq wiki!
+# Welcome to the RNA-Seq wiki!
 
-IN-PROGRESS
+This wiki is a condensed version of the differential expression analysis of neuronal cell type-specific translational profiles. The guide is designed to provide reproducible code that can be generally applied to any directory structure.  
 
-Why align to genome over the transcriptome?
+## Experimental Design
 
-Experimental Design
-
-Covariates of this experiment. Gender, type, region 
+Covariates: 
+* gender
+* cell type
+* brain region 
 
 Filtering 
 
