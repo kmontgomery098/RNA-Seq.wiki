@@ -2,7 +2,7 @@ FastQC was used to assess per base sequence quality, GC content, sequence length
 
 A few samples were adapter trimmed with BBDuk in order to improve read quality (BBtools). 
 ```
-export DATA=/pathtofiles
+export DATA=/path-to-files
 for file in $DATA/*.fastq.gz; do
 	BASE=$(basename $file .fastq.gz)
 	$BBT/bbduk.sh in=$DATA/$BASE.fastq.gz out=$DATA/trimmed/$BASE.fastq.gz ref=$BBT/resources/adapters.fa ktrim=r k=23 mink=11 hdist=1; done
