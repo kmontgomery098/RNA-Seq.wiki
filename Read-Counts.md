@@ -4,3 +4,5 @@ Read counts were generated with two different methods, StringTie and summarizeOv
 Masking ribosomal RNA sequences had no effect on overall count distribution. In any case, the method to achieve this masking involved obscuring rRNA genes during the count step with a grep –wv command on the GTF file. 
 
 # [String Tie](https://github.com/kmontgomery098/RNA-Seq/wiki/Read-Counts:-Stringtie)
+
+# [summarizeOverlaps](https://github.com/kmontgomery098/RNA-Seq/wiki/Read-Counts:-summarizeOverlaps)
