@@ -24,6 +24,8 @@ The following tools are used in this analysis:
 
 [Gene Networks](https://github.com/kmontgomery098/RNA-Seq/wiki/Gene-Networks)
 
+[Citations](https://github.com/kmontgomery098/RNA-Seq/wiki/Citations)
+
 
 
 
