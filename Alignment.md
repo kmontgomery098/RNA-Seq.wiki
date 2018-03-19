@@ -2,7 +2,7 @@ Reads were aligned to the GRCm38 release 84 version of the M. musculus genome fr
 
 In a human RNA-Seq data set, greater than 35% of reads with a length of 100bp will span multiple exons (Pertea, 2016). For this reason, alignment algorithm composition for RNA-Seq data must account for spliced alignments. The technology utilizes a combination of global Ferragina-Manzini (FM) indices and local FM indexing to efficiently align reads and account for reads that span introns. First, reads are broadly aligned to the global index. When a read doesn’t properly align to a single exon, the local index, spanning 64kb, is used to refine the alignment and correctly extend the read (Kim, 2015). 
 
-### Technological Note
+### Tech Note
 HISAT2 generally yielded alignment speeds less than 1.5 hours per sample, indicating 1 million reads could be aligned in a few minutes. The directory structure is very important in order to maintain organization of samples. Additionally, the data can grow exponentially with each step! A master directory holds all of the raw read data in a secondary directories, each named by sample. The outer for loop is to enter each sub-directory (sample by sample). The base name of the indexed genome files (.ht2 file type) is required for option -x, the reference genome path name M_REF.
 
 The sample naming convention is: samplename_S#_L00#_R1_001.fastq.gz
