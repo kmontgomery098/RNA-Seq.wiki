@@ -14,7 +14,8 @@ for f in /path-to-directories/*
 		[ -d $f ] && cd "$f" && echo Entering into $f
 		for y in `ls *.fastq.gz | sed 's/_L00[1234]_R1_001.fastq.gz//g' | sort -u`
 		do
-			time $HISAT2_HOME/hisat2 -x $M_REF --dta -U $DATA/${f}/${y}_L001_R1_001.fastq.gz,$DATA/${f}/${y}_L002_R1_001.fastq.gz,$DATA/${f}/${y}_L003_R1_001.fastq.gz,$DATA/${f}/${y}_L004_R1_001.fastq.gz -S ./${y}.sam ; done
+			time $HISAT2_HOME/hisat2 -x $M_REF --dta -U $DATA/${f}/${y}_L001_R1_001.fastq.gz,$DATA/${f}/${y}_L002_R1_001.fastq.gz,$DATA/${f}/${y}_L003_R1_001.fastq.gz,$DATA/${f}/${y}_L004_R1_001.fastq.gz -S ./${y}.sam
+                done
 	done
 ```
 
