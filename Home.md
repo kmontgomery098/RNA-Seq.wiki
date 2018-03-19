@@ -1,6 +1,6 @@
 # Welcome to the RNA-Seq wiki!
 
-This wiki is a condensed version of the differential expression analysis of neuronal cell type-specific translational profiles using RNA-Seq data. The guide is designed to provide reproducible code that can be generally applied to any directory structure for this type of analysis.  
+This wiki is a condensed version of the differential expression analysis of neuronal cell type-specific translational profiles using RNA-Seq data. The guide is designed to provide reproducible code that can be generally applied to any directory structure for this type of analysis. Additionally, some explanation related to the biological significance of each step is included.   
 
 The following tools are used in this analysis: 
 * [Fast QC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
