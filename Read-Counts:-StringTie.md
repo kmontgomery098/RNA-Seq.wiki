@@ -1,0 +1,3 @@
+As input, StringTie requires spliced read alignments as sorted .bam files and a reference annotation GTF file to direct assembly. 
+
+First, transcript expression is quantified per sample. The HISAT2, StringTie and finally Ballgown package, which was not used in this analysis, comprise the new Tuxedo package. The previous Tuxedo package consisted of TopHat2 and Cufflinks, therefore the merge step can be understood as interchangeable to cuffmerge. 
