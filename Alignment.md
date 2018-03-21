@@ -9,10 +9,10 @@ The sample naming convention is: samplename_S#_L00#_R1_001.fastq.gz
 ```
 export M_REF=/path-to-indexed-genome/genome_tran
 export DATA=/path-to-files
-for f in /path-to-directories/*
+for f in /path-to-directories/*/
 	do
-		[ -d $f ] && cd "$f" && echo Entering into $f
-		for y in `ls *.fastq.gz | sed 's/_L00[1234]_R1_001.fastq.gz//g' | sort -u`
+		cd "$f" && echo Entering into $f || {echo "Error:could not enter into $f";continue;}
+		for y in $(ls *.fastq.gz | sed 's/_L00[1234]_R1_001.fastq.gz//g' | sort -u)
 		do
 			time $HISAT2_HOME/hisat2 -x $M_REF --dta -U $DATA/${f}/${y}_L001_R1_001.fastq.gz,$DATA/${f}/${y}_L002_R1_001.fastq.gz,$DATA/${f}/${y}_L003_R1_001.fastq.gz,$DATA/${f}/${y}_L004_R1_001.fastq.gz -S ./${y}.sam
                 done
