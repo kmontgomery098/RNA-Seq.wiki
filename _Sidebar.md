@@ -2,6 +2,8 @@
 
 [Alignment](https://github.com/kmontgomery098/RNA-Seq/wiki/Alignment)
 
+[Read Counts](https://github.com/kmontgomery098/RNA-Seq/wiki/Read-Counts)
+
 [String Tie](https://github.com/kmontgomery098/RNA-Seq/wiki/Read-Counts:-Stringtie)
 
 [summarizeOverlaps](https://github.com/kmontgomery098/RNA-Seq/wiki/Read-Counts:-summarizeOverlaps)
