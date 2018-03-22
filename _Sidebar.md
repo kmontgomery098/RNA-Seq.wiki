@@ -8,3 +8,5 @@
 
 [Filtering](https://github.com/kmontgomery098/RNA-Seq/wiki/Filtering)
 
+[Normalization](https://github.com/kmontgomery098/RNA-Seq/wiki/Normalization)
+
