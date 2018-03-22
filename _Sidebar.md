@@ -6,3 +6,5 @@
 
 [summarizeOverlaps](https://github.com/kmontgomery098/RNA-Seq/wiki/Read-Counts:-summarizeOverlaps)
 
+[Filtering](https://github.com/kmontgomery098/RNA-Seq/wiki/Filtering)
+
