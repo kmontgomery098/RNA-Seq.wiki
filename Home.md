@@ -31,32 +31,17 @@ The following tools are used in this analysis:
 [Citations](https://github.com/kmontgomery098/RNA-Seq/wiki/Citations)
 
 
-Experimental Design
-
-Covariates: 
-* gender
-* cell type
-* brain region 
+The objective of this study is to apply RNA-Seq coupled with cell type-specific immunoprecipitation targeting ribosome bound-mRNA to characterize the translational profile of the different Kiss1 populations in male and female mice and their regulation by the steroid milieu. As many studies of Kiss1 mRNA expression were completed using standard gene expression techniques, RNA-Seq technology has the potential to reveal a deeper characterization of the active gene network. Research objectives are a combination of hypothesis driven objectives and discovery science. 
 
 
 
 
 
-Filtering 
 
-Common practice to exclude 0 count data 
 
-DESEQ - limma - voom have better control of false positives 
 
-Normalization
 
-Ballgown object normalizes samples by.... (Pertea, 2016)
 
-EdgeR pseudocounts (CML) only applicable with a single factor
 
-Statistics 
-
-Non-parametric test more appropriate than ANOVA 
-3-way sex,celltype,brain region? 
 
 
