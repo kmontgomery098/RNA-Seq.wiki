@@ -8,6 +8,8 @@ The following tools are used in this analysis:
 * [StringTie](https://ccb.jhu.edu/software/stringtie/index.shtml?t=manual)
 * [Bioconductor summarizeOverlaps](http://www.bioconductor.org/packages//2.11/bioc/vignettes/GenomicRanges/inst/doc/summarizeOverlaps.pdf)
 * [edgeR](https://www.bioconductor.org/packages/devel/bioc/vignettes/edgeR/inst/doc/edgeRUsersGuide.pdf)
+* [GO](http://www.geneontology.org/)
+* [GeneMANIA](https://genemania.org/)
 
 ## Steps
 [Quality Control of Reads](https://github.com/kmontgomery098/RNA-Seq/wiki/Quality-Control)
