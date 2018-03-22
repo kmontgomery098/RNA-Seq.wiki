@@ -14,3 +14,7 @@
 
 [Differential Expression](https://github.com/kmontgomery098/RNA-Seq/wiki/Differential-Expression)
 
+[Gene Ontology](https://github.com/kmontgomery098/RNA-Seq/wiki/Gene-Ontology)
+
+
+
