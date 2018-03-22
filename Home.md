@@ -31,6 +31,8 @@ The following tools are used in this analysis:
 [Citations](https://github.com/kmontgomery098/RNA-Seq/wiki/Citations)
 
 
+## Objective
+
 The objective of this study is to apply RNA-Seq coupled with cell type-specific immunoprecipitation targeting ribosome bound-mRNA to characterize the translational profile of the different Kiss1 populations in male and female mice and their regulation by the steroid milieu. As many studies of Kiss1 mRNA expression were completed using standard gene expression techniques, RNA-Seq technology has the potential to reveal a deeper characterization of the active gene network. Research objectives are a combination of hypothesis driven objectives and discovery science. 
 
 
