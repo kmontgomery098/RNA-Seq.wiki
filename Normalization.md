@@ -20,4 +20,7 @@ TMM normalization is integrated into the edgeR workflow with calcNormFactors.
 d<-calcNormFactors(d,method="TMM")
 #d is a DGEList object
 ```
- 
+
+<a href="https://ibb.co/cEJVpc"><img src="https://preview.ibb.co/g6nO9c/Screen_Shot_2018_03_21_at_11_02_26_PM.png" alt="Screen_Shot_2018_03_21_at_11_02_26_PM" border="0"></a>
+
+Count Distribution with Log2 Transformed TMM Normalization. All sample distributions are approximately even. This figure is only for visualization purposes as all TMM normalization was performed per DE analysis. Counts are filtered with filterCounts and then applied to a formal edgeR DGEList. TMM normalization is integrated into the edgeR workflow. MA plots are another technique  to visually confirm normalization. 
