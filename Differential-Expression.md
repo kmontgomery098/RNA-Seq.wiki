@@ -16,11 +16,27 @@ BCV has a direct effect on power and this effect can be modeled with the RNASeqP
 
 Multidimensional scaling (MDS), very similar to principal component analysis (PCA), is a method of visualizing complex data in two-dimension (2D). This method of visualization is particularly useful for RNA-Seq data as distances between data points represent log2-fold-changes (FC). Plot distribution can inform of relatedness between samples, as well as relatedness between replicates. Distances correlate to leading BCV between samples.
 
+Complete code available in de_anova-like.Rmd and exploratory.Rmd.
+
+```
+#count data read into plotMDS and phenotype information is associated to specific graphics (shape and color)
+plotMDS(d_all,pch=points[group],col=colors[group],bg=colors.bg[group],cex=2,method="bcv")
+legend("bottomleft",legend=levels(group),pch=points,col=colors,pt.bg=colors.bg,ncol=3)
+title(main="Multidimensional Scaling of All Samples in 2D")
+```
+
 Correlation is another method of examining reproducibility of biological replicates. ENCODE proposes a spearman correlation greater than 0.9 between isogenic replicates is standard in RNA-Seq experiments (ENCODE, 2016). 
 
 ## Generalized Linear Models (GLM)
 
 Negative binomial generalized linear models (GLMs) are applicable to non-normally distributed count data. A log-linear model with explanatory covariates, dispersion and mean, is fit for each gene. Model fit is integrated into the edgeR workflow where statistical tests are applied genewise. Each calculation is repeatedly fit or calculated until convergence. This repeated check for convergence is performed with a unique line search algorithm, improving efficiency and accuracy. Efficiency is further improved by performing these calculations in parallel for each gene (McCarthy, 2012). glmFit will fit the model in R and the dispersion parameter must be specified or it will default to genewise. 
+
+```
+#d1 is a DGEList object created in EdgeR
+d1<-estimateDisp(d1,design,robust=TRUE) #no effect on downstream analysis but identifies genes that are outliers for mean disperion trend
+fit<-glmFit(d1,design)
+lrt<-glmLRT(fit,contrast=c(-1,1))
+```
 
 ## Testing Significance Relative to a Fold-Change Threshold (TREAT)
 
@@ -28,3 +44,11 @@ Negative binomial generalized linear models (GLMs) are applicable to non-normall
 
  McCarthy et al. (2009) proposes an alternative to testing for genes that deviate from 0 contrasts by performing a modified likelihood ratio test. Testing significance relative to a fold-change threshold (TREAT) is a statistical model to more precisely represent biologically meaningful differential expressions. The test is contained in the edgeR function glmTreat.  While identifying differential expression, arbitrary application of a static threshold for logfold change and p-value inflates the FDR. Rigorous testing on simulated, biological and quality control data provided evidence that this method, TREAT, had the lowest FDR. Additionally, this method identifies the most informative gene ontologies. In this analysis, Log2-FC of 1.1 is set. A value of 1.1 can be interpreted as a 10% FC. The use of this value is based on the rationale that fold changes smaller than 10% are generally not of significant biological interest (McCarthy, 2009). Importantly, this function does not modify FC, only FDR. 
 
+```
+reg<-makeContrasts(regionarc-regionavpv,levels=design)
+top<-topTags(lrt,n=Inf)
+#glmTreat used to focus on biologically meaningful genes 
+treat<-glmTreat(fit,con=reg,lfc=log2(1.1))
+list<-decideTestsDGE(treat)
+summary(decideTestsDGE(treat))
+```
