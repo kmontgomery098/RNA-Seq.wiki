@@ -5,9 +5,9 @@ This wiki is a condensed version of the differential expression analysis of neur
 The following tools are used in this analysis: 
 * [Fast QC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 * [HISAT2](https://ccb.jhu.edu/software/hisat2/index.shtml)
-*[StringTie](https://ccb.jhu.edu/software/stringtie/index.shtml?t=manual)
-*[Bioconductor summarizeOverlaps](http://www.bioconductor.org/packages//2.11/bioc/vignettes/GenomicRanges/inst/doc/summarizeOverlaps.pdf)
-*[edgeR](https://www.bioconductor.org/packages/devel/bioc/vignettes/edgeR/inst/doc/edgeRUsersGuide.pdf)
+* [StringTie](https://ccb.jhu.edu/software/stringtie/index.shtml?t=manual)
+* [Bioconductor summarizeOverlaps](http://www.bioconductor.org/packages//2.11/bioc/vignettes/GenomicRanges/inst/doc/summarizeOverlaps.pdf)
+* [edgeR](https://www.bioconductor.org/packages/devel/bioc/vignettes/edgeR/inst/doc/edgeRUsersGuide.pdf)
 
 ## Steps
 [Quality Control of Reads](https://github.com/kmontgomery098/RNA-Seq/wiki/Quality-Control)
