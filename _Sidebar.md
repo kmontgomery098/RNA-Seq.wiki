@@ -16,5 +16,7 @@
 
 [Gene Ontology](https://github.com/kmontgomery098/RNA-Seq/wiki/Gene-Ontology)
 
+[Citations](https://github.com/kmontgomery098/RNA-Seq/wiki/Citations)
+
 
 
