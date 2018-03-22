@@ -4,14 +4,10 @@ Despite steps during RNA extraction or experimental design to quality control da
 
 Although Ballgown is proposed as a package to use in tandem with StringTie in Pertea et al., RPKM and upper quartile normalization implemented in the Stringtie-Ballgown workflow was not applicable to this data distribution. This normalization scheme was not sufficient and extreme distribution differences between samples persisted (Appendix Va.). Instead, a python script available from the StringTie website called prepDE.py was used to extract raw read counts and transcript data was manually normalized with edgeR to complete downstream analysis. Additionally, edgeR was used for downstream analysis of summarizeOverlaps output.
 
-Conditional quantile normalization (CQN) and trimmed mean of m-values (TMM) normalization were two between sample normalization methods assessed for this data set (Figure 4d-e). tweeDESeq had designed a normalizeCounts function which integrated these two methods. Visual confirmation with MA-plots and hypothesis testing was applied in order to identify which normalization method was uniformly accurate. A MA-plot represents log fold change and log concentration between two conditions on each axis (Appendix Vb.). CQN accounts for GC content and feature length therefore, an annotation file with GC content per gene was required input for this function. TMM adjusts library size to be approximately equal by applying a normalization factor to each sample. As a result, an effective library size adjusts all count values and is used to calculate dispersion. TMM normalization is integrated into the edgeR workflow with calcNormFactors.
+Conditional quantile normalization (CQN) and trimmed mean of m-values (TMM) normalization were two between sample normalization methods assessed for this data set (Figure 4d-e). tweeDESeq had designed a normalizeCounts function which integrated these two methods. Visual confirmation with MA-plots and hypothesis testing was applied in order to identify which normalization method was uniformly accurate. A MA-plot represents log fold change and log concentration between two conditions on each axis (Appendix Vb.). CQN accounts for GC content and feature length therefore, an annotation file with GC content per gene was required input for this function. TMM adjusts library size to be approximately equal by applying a normalization factor to each sample. As a result, an effective library size adjusts all count values and is used to calculate dispersion. TMM normalization is integrated into the edgeR workflow with calcNormFactors. 
+
+```
+d<-calcNormFactors(d,method="TMM")
+#d is a DGEList object
+```
  
-All sample distributions were repeatedly tested under the following assumption to confirm accuracy between sample normalization: 
-	
-A small portion of genes are expressed in any given cell type. Therefore, most genes should not be differentially expressed. If most genes are not differentially expressed, log ratios should be centered at 0 (Figure 4).
-b
-Figure 4. Hypothesis testing to check normalization procedure of 4 Female AVPV samples, 2 biological replicates for both the input (I), whole heterogeneous tissue transcripts and immunoprecipitates (IP), Kiss1 neuron transcripts . 4a. displays the distribution of read counts unnormalized. 4b displays normalized read count by total number or reads or library size. 4c. displays RPKM normalization that integrates feature lengths and library size as normalization factors. 4d. displays the TMM normalization method, the only method to perform as expected. TMM properly centers counts at 0. 4e displays CQN normalization that integrates GC content and feature length. This normalization did also not properly center counts at 0.
-e
-d
-a
-ca 
