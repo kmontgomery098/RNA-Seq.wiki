@@ -10,3 +10,5 @@
 
 [Normalization](https://github.com/kmontgomery098/RNA-Seq/wiki/Normalization)
 
+[Differential Expression](https://github.com/kmontgomery098/RNA-Seq/wiki/Differential-Expression)
+
